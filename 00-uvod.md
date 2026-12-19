@@ -2,7 +2,7 @@
 
 ## Charakteristika zákona
 
-Zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii nadobudol účinnosť 1. januára 1996 (§ 30). Nahradil zákon č. 46/1971 Zb. o geodézii a kartografii a tri vykonávacie vyhlášky Slovenského úradu geodézie a kartografie z rokov 1973 a 1974 (§ 29). Odvtedy bol viackrát novelizovaný; Slov-Lex k dátumu spracovania eviduje 10 časových verzií.
+Zákon Národnej rady Slovenskej republiky č. 215/1995 Z. z. o geodézii a kartografii bol prijatý 12. septembra 1995 a nadobudol účinnosť 1. januára 1996 (§ 30). Nahradil zákon č. 46/1971 Zb. o geodézii a kartografii a tri vykonávacie vyhlášky Slovenského úradu geodézie a kartografie z rokov 1973 a 1974 (§ 29). Odvtedy bol viackrát novelizovaný; Slov-Lex k dátumu spracovania eviduje 10 časových verzií.
 
 Zákon je základným predpisom verejného práva pre oblasť zememeračstva a mapovania. Upravuje, kto a za akých podmienok môže vykonávať geodetické a kartografické činnosti (§ 5), ktoré z nich majú pre ich význam osobitný režim „vybraných“ činností s povinným autorizačným overením (§ 6 až 8, § 10) a v niektorých prípadoch aj úradným overením okresným úradom (§ 9), a aké povinnosti majú ich vykonávatelia – najmä dodržiavať kvalitatívne podmienky a odovzdávať výsledky do štátnej dokumentácie (§ 11 až 13). Zákon tiež obmedzuje vlastníkov nehnuteľností v prospech geodetických činností (vstup, umiestnenie zariadení geodetických bodov, osekávanie porastov) a zároveň ich chráni nárokmi na náhradu (§ 14 až 17).
 
@@ -11,7 +11,7 @@ Popri tom zákon upravuje dve oblasti so širším dosahom: štandardizáciu geo
 ## Základné údaje
 
 - **Číslo a názov:** 215/1995 Z. z., zákon Národnej rady Slovenskej republiky o geodézii a kartografii
-- **Účinnosť od:** 1. januára 1996
+- **Prijatý:** 12. septembra 1995; **účinnosť od:** 1. januára 1996
 - **Konsolidované znenie, z ktorého komentár vychádza:** účinné od 1. 4. 2025 (verzia `20250401`), účinné ku dňu spracovania 20. 12. 2026
 - **Zdroj:** [Slov-Lex, verzia 20250401](https://static.slov-lex.sk/static/SK/ZZ/1995/215/20250401.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1995/215/ZZ_1995_215_20250401.pdf)
 - **Budúce znenia:** Slov-Lex ku dňu spracovania neeviduje žiadne budúce (zatiaľ neúčinné) znenie zákona.
