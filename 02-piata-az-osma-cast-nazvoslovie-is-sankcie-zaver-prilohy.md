@@ -40,6 +40,11 @@ Odsek 7 určuje záväznosť štandardizovaných názvov pre vydavateľov kartog
 
 Príklad: Vydavateľstvo turistických máp uvedie pri vrchu miestny ľudový názov odlišný od štandardizovaného. Ak vydá mapu bez štandardizovaného názvu, dopúšťa sa porušenia poriadku podľa § 25 ods. 1 písm. d), ktoré prejednáva úrad (§ 25a) a za ktoré hrozí pokuta do 3 300 eur (§ 25 ods. 2 písm. b)).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/18/2018](https://obcan.justice.sk/content/public/item/f5a311e7-e89d-467a-9d63-0067cba98a7d) — 23. 1. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžk-18-2018.md)
+  > „Ochrany subjektívnych práv sa môžu dovolávať len tie subjekty, o ktorých práva a právom chránené záujmy ide. Žalobca ako subjekt administratívneho konania by musel na orgáne verejnej správy uplatniť nárokovateľné verejné subjektívne právo, ktoré by mu ako subjektu vyplývalo z právneho predpisu. Štandardizácia geografického názvoslovia spočívajúca štandardizácii názvu lokality „Slovenské opálové bane“ v zmysle § 18 ods. 1 zákona č. 215/1995 Z.z. o geodézii a kartografii nie je verejným subjektívnom právom žalobcu, ale prevažuje v nej verejný záujem. Aktívne legitimovaným na podanie takejto žaloby je prokurátor v zmysle § 177 ods. 2 SSP.“
+
 #### ŠIESTA ČASŤ — INFORMAČNÝ SYSTÉM GEODÉZIE, KARTOGRAFIE A KATASTRA
 
 ### § 19 — Spravovanie informačného systému geodézie, kartografie a katastra

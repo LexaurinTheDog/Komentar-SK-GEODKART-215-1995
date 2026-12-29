@@ -573,3 +573,11 @@ Odsek 2 upravuje osobitný nárok vlastníka, ktorý je umiestnením zariadenia 
 Odsek 3 odkazuje pri uplatnení oboch nárokov na § 106 Občianskeho zákonníka, ktorý upravuje premlčanie práva na náhradu škody. Odsek 4 opakuje a zovšeobecňuje povinnosť šetriť dotknutú nehnuteľnosť a práva vlastníkov, čím nadväzuje na zásadu minimálneho zásahu v § 14 ods. 1.
 
 Príklad: Geodetická spoločnosť pri vytyčovaní prejde terénnym vozidlom cez obrábané pole a poškodí úrodu. Vlastník môže uplatniť náhradu škody podľa odseku 1 bez ohľadu na to, že spoločnosť mala oprávnenie vjazdu podľa § 14 ods. 1, pretože toto oprávnenie ju nezbavuje povinnosti šetriť nehnuteľnosť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/113/2017](https://www.nsud.sk/data/att/314/546009.202ca5.pdf) — 22. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-113-2017.md)
+  > „Predmetný geometrický plán bol autorizačne overený autorizovaným geodetom a kartografom, ktorému vyplýva povinnosť pred samotným autorizačným overením preskúmať presnosť a náležitosti vybraných geodetických a kartografických činností, t. j. geometrického plánu (§ 55 ods. 1 vyhláška č. 178/1996 Z.z., § 15 ods. 2 smernice). Autorizačným overením preberá autorizovaný geodet a kartograf spoluzodpovednosť okrem iného, aj za presnosť meračských, výpočtových a zobrazovacích prác (§ 15 ods. 2 smernica). Spoločne s autorizovaným geodetom a kartografom vyplýva táto zodpovednosť aj fyzickým a právnickým osobám, ktoré geometrický plán vyhotovujú (§ 17 zákon č. 215/1995 Z.z.).“
+  >
+  > „Katastrálny odbor nebol povinný preskúmať presnosť, prípadne kontrolné merania pred úradným overením geometrického plánu, ale mal iba možnosť takúto prieskumnú činnosť vykonať (§ 16 ods. 5 smernica).“
+  *Poznámka:* Rozhodnutie posudzuje geometrický plán z roku 2005 podľa vtedy účinných predpisov (vrátane vykonávacej vyhlášky a smernice).
